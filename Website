@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scappoose Wrestling</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #000;
+            color: #fff;
+            scroll-behavior: smooth;
+        }
+        .scappoose-orange {
+            color: #ff8c00;
+        }
+        .bg-scappoose-orange {
+            background-color: #ff8c00;
+        }
+        .border-scappoose-orange {
+            border-color: #ff8c00;
+        }
+        nav a:hover {
+            color: #ff8c00;
+        }
+        .section-page {
+            min-height: calc(100vh - 64px); /* Adjust for nav bar height */
+        }
+        .logo-text {
+            color: #ff8c00;
+            font-weight: bold;
+        }
+        /* Custom styles for the responsive navigation */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+                background-color: #000;
+                position: absolute;
+                top: 64px;
+                left: 0;
+            }
+            .nav-links.active {
+                display: flex;
+            }
+            .nav-links a {
+                padding: 1rem 0;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            .hamburger {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body class="bg-black text-white">
+
+    <!-- Navigation -->
+    <nav class="bg-black p-4 sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#home" class="flex items-center space-x-2 logo-link">
+                <!-- Replace with your 'S' logo. Make sure to update the alt text and src. -->
+                <img src="https://placehold.co/40x40/ff8c00/000000?text=S" alt="Scappoose Wrestling S Logo" class="h-10 w-10">
+                <span class="text-2xl font-bold scappoose-orange hidden sm:block">SCAPPOOSE WRESTLING</span>
+            </a>
+            <div class="hamburger md:hidden">
+                <button id="menu-btn" class="text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="nav-links md:flex md:space-x-8 text-lg font-medium">
+                <a href="#home" class="hover:scappoose-orange page-link">Home</a>
+                <a href="#about" class="hover:scappoose-orange page-link">About Us</a>
+                <a href="#programs" class="hover:scappoose-orange page-link">Programs</a>
+                <a href="#schedule" class="hover:scappoose-orange page-link">Schedule</a>
+                <a href="#coaches" class="hover:scappoose-orange page-link">Coaches</a>
+                <a href="#registration" class="hover:scappoose-orange page-link">Registration</a>
+                <a href="#contact" class="hover:scappoose-orange page-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container for "pages" -->
+    <main id="content" class="container mx-auto px-4 py-8">
+
+        <!-- Home Page -->
+        <section id="home" class="section-page flex flex-col items-center justify-center text-center p-8">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">
+                Welcome to <span class="scappoose-orange">Scappoose Wrestling</span>
+            </h1>
+            <p class="text-xl md:text-2xl max-w-2xl mb-8">
+                Your future on the mat starts here. Dedicated to building champions on and off the mat.
+            </p>
+            
+            <!-- Replace with your main Scappoose Wrestling logo with the feather. -->
+            <img src="https://placehold.co/800x200/ff8c00/000000?text=SCAPPOOSE+WRESTLING+INDIANS+LOGO" alt="Scappoose Wrestling Logo" class="mb-8 rounded-lg shadow-lg max-w-full h-auto">
+            
+            <!-- Calendar and Photo Gallery -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-6xl">
+                <!-- Placeholder for Calendar -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <h2 class="text-3xl font-bold scappoose-orange mb-4">Calendar</h2>
+                    <div class="h-64 bg-gray-700 rounded-lg flex items-center justify-center text-gray-500">
+                        Calendar widget placeholder.
+                    </div>
+                </div>
+                <!-- Placeholder for Photo Gallery -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <h2 class="text-3xl font-bold scappoose-orange mb-4">Photo Gallery</h2>
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://placehold.co/200x200/555/fff?text=Photo+1" alt="Gallery Photo 1" class="rounded-lg">
+                        <img src="https://placehold.co/200x200/555/fff?text=Photo+2" alt="Gallery Photo 2" class="rounded-lg">
+                        <img src="https://placehold.co/200x200/555/fff?text=Photo+3" alt="Gallery Photo 3" class="rounded-lg">
+                        <img src="https://placehold.co/200x200/555/fff?text=Photo+4" alt="Gallery Photo 4" class="rounded-lg">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Us Page -->
+        <section id="about" class="section-page hidden flex-col items-center justify-center text-center p-8">
+            <h2 class="text-4xl md:text-5xl font-bold scappoose-orange mb-8">About Scappoose Wrestling</h2>
+            <div class="max-w-4xl mx-auto text-lg text-gray-300">
+                <p class="mb-4">
+                    [Your About Us text here]. Our mission is to create a nurturing and challenging environment for athletes of all ages and skill levels. We believe wrestling is more than just a sport; it's a way to build character, discipline, and mental toughness that will benefit our athletes for a lifetime.
+                </p>
+                <p class="mb-4">
+                    At Scappoose Wrestling, we are committed to helping each individual reach their full potential. Our coaching staff focuses on fundamental techniques, advanced strategies, and the importance of teamwork. We're proud to be the Indians, and we carry our heritage with honor on every mat.
+                </p>
+            </div>
+        </section>
+
+        <!-- Programs Page -->
+        <section id="programs" class="section-page hidden flex-col items-center justify-center p-8">
+            <h2 class="text-4xl md:text-5xl font-bold scappoose-orange mb-8 text-center">Programs & Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-6xl">
+                <!-- Program Card 1 -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg text-center">
+                    <h3 class="text-2xl font-bold text-white mb-2">Youth Wrestling</h3>
+                    <p class="text-gray-400 mb-4">
+                        [Details about your Youth Wrestling program]. This program is for young athletes learning the basics of the sport.
+                    </p>
+                    <button class="bg-scappoose-orange text-black font-bold py-2 px-6 rounded-full hover:bg-orange-600 transition duration-300">
+                        Learn More
+                    </button>
+                </div>
+                <!-- Program Card 2 -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg text-center">
+                    <h3 class="text-2xl font-bold text-white mb-2">High School Prep</h3>
+                    <p class="text-gray-400 mb-4">
+                        [Details about your High School Prep program]. Designed for experienced athletes preparing for high school competition.
+                    </p>
+                    <button class="bg-scappoose-orange text-black font-bold py-2 px-6 rounded-full hover:bg-orange-600 transition duration-300">
+                        Learn More
+                    </button>
+                </div>
+                <!-- Program Card 3 -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg text-center">
+                    <h3 class="text-2xl font-bold text-white mb-2">Private Coaching</h3>
+                    <p class="text-gray-400 mb-4">
+                        [Details about your Private Coaching]. One-on-one sessions for personalized training and skill development.
+                    </p>
+                    <button class="bg-scappoose-orange text-black font-bold py-2 px-6 rounded-full hover:bg-orange-600 transition duration-300">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Schedule Page -->
+        <section id="schedule" class="section-page hidden flex-col items-center justify-center text-center p-8">
+            <h2 class="text-4xl md:text-5xl font-bold scappoose-orange mb-8">Practice Schedule</h2>
+            <div class="bg-gray-800 p-6 rounded-lg shadow-lg w-full max-w-4xl">
+                <!-- Placeholder for a schedule table -->
+                <table class="table-auto w-full text-left text-gray-300">
+                    <thead>
+                        <tr class="scappoose-orange border-b-2 border-scappoose-orange">
+                            <th class="py-2">Day</th>
+                            <th class="py-2">Time</th>
+                            <th class="py-2">Program</th>
+                            <th class="py-2">Location</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="py-2">Monday</td>
+                            <td class="py-2">5:00 PM - 6:30 PM</td>
+                            <td class="py-2">Youth Wrestling</td>
+                            <td class="py-2">Scappoose High School</td>
+                        </tr>
+                        <tr>
+                            <td class="py-2">Tuesday</td>
+                            <td class="py-2">6:00 PM - 8:00 PM</td>
+                            <td class="py-2">High School Prep</td>
+                            <td class="py-2">Scappoose High School</td>
+                        </tr>
+                        <!-- Add more rows as needed -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Coaches Page -->
+        <section id="coaches" class="section-page hidden flex-col items-center justify-center text-center p-8">
+            <h2 class="text-4xl md:text-5xl font-bold scappoose-orange mb-8">Our Coaching Staff</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-6xl">
+                <!-- Coach Card 1 -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg flex flex-col items-center">
+                    <img src="https://placehold.co/150x150/ff8c00/000?text=Coach" alt="Coach's Photo" class="rounded-full mb-4">
+                    <h3 class="text-2xl font-bold text-white">Coach's Name</h3>
+                    <p class="text-sm text-gray-400">Head Coach</p>
+                    <p class="mt-4 text-gray-300 text-sm">
+                        [Coach's Bio here]. Briefly describe their experience, achievements, and coaching philosophy.
+                    </p>
+                </div>
+                <!-- Coach Card 2 -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg flex flex-col items-center">
+                    <img src="https://placehold.co/150x150/ff8c00/000?text=Coach" alt="Coach's Photo" class="rounded-full mb-4">
+                    <h3 class="text-2xl font-bold text-white">Coach's Name</h3>
+                    <p class="text-sm text-gray-400">Assistant Coach</p>
+                    <p class="mt-4 text-gray-300 text-sm">
+                        [Coach's Bio here]. Briefly describe their experience, achievements, and coaching philosophy.
+                    </p>
+                </div>
+                <!-- Add more coach cards as needed -->
+            </div>
+        </section>
+
+        <!-- Registration Page -->
+        <section id="registration" class="section-page hidden flex-col items-center justify-center text-center p-8">
+            <h2 class="text-4xl md:text-5xl font-bold scappoose-orange mb-8">Registration</h2>
+            <div class="bg-gray-800 p-6 rounded-lg shadow-lg w-full max-w-2xl">
+                <p class="text-lg text-gray-300 mb-6">
+                    [Your registration instructions here]. This section can have a link to an external registration form or a simple contact form.
+                </p>
+                <button class="bg-scappoose-orange text-black font-bold py-3 px-8 rounded-full hover:bg-orange-600 transition duration-300">
+                    Register Now
+                </button>
+            </div>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="section-page hidden flex-col items-center justify-center text-center p-8">
+            <h2 class="text-4xl md:text-5xl font-bold scappoose-orange mb-8">Contact Us</h2>
+            <div class="bg-gray-800 p-6 rounded-lg shadow-lg w-full max-w-2xl">
+                <p class="text-lg text-gray-300 mb-4">
+                    [Your contact information here].
+                </p>
+                <p class="text-md text-gray-400 mb-2">
+                    Email: <a href="mailto:info@scappoosewrestling.com" class="scappoose-orange">info@scappoosewrestling.com</a>
+                </p>
+                <p class="text-md text-gray-400">
+                    Phone: <a href="tel:555-555-5555" class="scappoose-orange">555-555-5555</a>
+                </p>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-black p-4 text-center text-sm text-gray-500">
+        &copy; 2024 Scappoose Wrestling. All Rights Reserved.
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navLinks = document.querySelectorAll('.page-link');
+            const hamburgerBtn = document.getElementById('menu-btn');
+            const navMenu = document.querySelector('.nav-links');
+            const allSections = document.querySelectorAll('.section-page');
+
+            function showPage(pageId) {
+                allSections.forEach(section => {
+                    section.classList.add('hidden');
+                });
+                const targetSection = document.getElementById(pageId);
+                if (targetSection) {
+                    targetSection.classList.remove('hidden');
+                    targetSection.classList.add('flex');
+                }
+            }
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const pageId = e.target.getAttribute('href').substring(1);
+                    showPage(pageId);
+                    window.history.pushState(null, '', '#' + pageId);
+                    if (navMenu.classList.contains('active')) {
+                        navMenu.classList.remove('active');
+                    }
+                });
+            });
+
+            // Handle back/forward button clicks
+            window.addEventListener('hashchange', () => {
+                const pageId = window.location.hash.substring(1) || 'home';
+                showPage(pageId);
+            });
+
+            // Initial page load
+            const initialPage = window.location.hash.substring(1) || 'home';
+            showPage(initialPage);
+
+            // Hamburger menu functionality
+            hamburgerBtn.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
